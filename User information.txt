@@ -1,0 +1,5 @@
+1.) To run this code one should have python installed in their device.
+
+2.) One should install pynput to their device after installing the python.
+    One can download it by copying and pasting the below set of lined in the command prompt.
+    pip install pynput
